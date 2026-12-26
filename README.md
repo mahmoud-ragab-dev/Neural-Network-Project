@@ -2,9 +2,10 @@
 ## Interactive Neural Network Learning System Using Python and Streamlit
 
 ## 🚀 Live Demo
+
 Try the application online:
 
-[**Open Neural Network Project**](https://uhuh6k6ngfk9fcqpfvab7jy.streamlit.app)
+[**Open Neural Network Project**](https://uhu6k6ngfk9fcqpfvab7jy.streamlit.app/)
 
 ---
 
@@ -12,30 +13,33 @@ Try the application online:
 
 The Neural Network Project is an interactive educational application developed using Python and Streamlit.
 
-The main purpose of this project is to help students understand how Artificial Neural Networks work through practical examples and interactive experiments.
+The main goal of this project is to help students understand the fundamental concepts of Artificial Neural Networks through practical examples and interactive experiments.
 
-Instead of only explaining neural network concepts theoretically, the application allows users to change parameters, run experiments, observe calculations, and visualize results.
+The application allows users to change parameters, perform experiments, observe calculations, and visualize results through a simple and interactive interface.
 
-The project covers the main stages of neural network learning, from forward propagation to classification.
+The project covers different stages of neural network learning, from forward propagation to classification.
 
 ## 🎯 Project Objectives
 
-- Understand the structure of Artificial Neural Networks.
-- Learn how forward propagation works.
-- Understand loss functions and backpropagation.
-- Explore different learning rates and their effects.
+- Understand the basic structure of Artificial Neural Networks.
+- Learn how data moves through neural network layers.
+- Understand forward propagation and activation functions.
+- Learn about loss functions and backpropagation.
+- Explore the effect of different learning rates.
 - Understand regularization techniques.
-- Demonstrate overfitting and how to reduce it.
+- Demonstrate overfitting and its effects.
 - Build and evaluate a neural network classification model.
 
 ## 🛠️ Technologies Used
 
-- **Python:** Main programming language.
-- **NumPy:** Mathematical operations and neural network calculations.
-- **Pandas:** Data handling.
-- **Matplotlib:** Data visualization and plotting.
-- **Scikit-learn:** Dataset loading, preprocessing, and evaluation.
-- **Streamlit:** Interactive web application interface.
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| NumPy | Mathematical operations and neural network calculations |
+| Pandas | Data handling |
+| Matplotlib | Data visualization |
+| Scikit-learn | Dataset loading, preprocessing, and evaluation |
+| Streamlit | Interactive web application interface |
 
 ## 📂 Project Structure
 
@@ -61,52 +65,62 @@ Neural-Network-Project/
 └── requirements.txt
 ```
 
-### Main Files
+### Main Files Description
 
-- **app.py:** The main application file. It displays the interface and connects the different project modules.
-- **forward.py:** Contains forward propagation calculations.
-- **backpropagation.py:** Contains backpropagation-related calculations.
-- **training.py:** Handles neural network training.
-- **regularization.py:** Implements regularization techniques.
+- **app.py:** The main application file. It creates the Streamlit interface and connects the different project sections.
+- **forward.py:** Contains functions related to forward propagation.
+- **backpropagation.py:** Contains backpropagation calculations.
+- **training.py:** Handles neural network training operations.
+- **regularization.py:** Contains regularization-related functionality.
 - **dropout.py:** Demonstrates the dropout technique.
-- **overfitting.py:** Provides experiments related to overfitting.
-- **classification.py:** Contains the classification model and its functions.
-- **test_classification.py:** Tests the classification functionality.
-- **requirements.txt:** Contains the required Python packages.
+- **overfitting.py:** Contains functionality for the overfitting experiment.
+- **classification.py:** Contains the classification model, training, and prediction functions.
+- **test_classification.py:** Used to test the classification functionality.
+- **requirements.txt:** Contains the Python packages required to run the application.
 
-## 📚 Project Sections
+## 📚 Application Sections
 
-### 1. Forward Propagation
+The application consists of six main sections:
 
-This section explains how input data moves through a neural network.
+### 1. Home
+
+The Home page provides an overview of the project and introduces its main features.
+
+It displays general information about the application, including the dataset and the neural network framework.
+
+### 2. Forward Propagation
+
+This section explains how input data moves through the layers of a neural network.
 
 Users can:
 - Select the number of input features.
-- Change hidden layer sizes.
+- Change the hidden layer sizes.
 - Choose an activation function.
 - Enter input values.
-- View the calculated outputs of the network layers.
+- Observe the calculated values of the network layers.
 
 Supported activation functions:
 - ReLU
 - Sigmoid
 - Tanh
 
-### 2. Training & Backpropagation
+### 3. Training & Backpropagation
 
 This section demonstrates how a neural network learns by calculating errors and updating its parameters.
 
 It includes:
-- Loss calculation using Mean Squared Error (MSE).
+- Mean Squared Error (MSE).
 - Backpropagation.
 - Numerical gradient checking.
 - Weight updates.
-- Comparison between different learning rates.
+- Learning rate comparison.
 - Cost versus iterations visualization.
 
-### 3. Regularization
+Users can compare different learning rates and observe their effects on training.
 
-This section explains how regularization helps control model complexity and reduce overfitting.
+### 4. Regularization
+
+This section explains how regularization techniques help control model complexity and reduce overfitting.
 
 It demonstrates:
 - L1 Regularization.
@@ -114,65 +128,71 @@ It demonstrates:
 - Weight Decay.
 - Dropout.
 
-Users can compare model training results with and without regularization.
+The application allows users to compare training results with and without regularization.
 
-### 4. Overfitting
+### 5. Overfitting
 
 This section demonstrates the difference between training performance and validation performance.
 
-It provides:
+It includes:
 - Training and validation datasets.
-- Training and validation loss curves.
-- An experiment showing how overfitting can occur.
-- A comparison between training loss and validation loss.
+- Training loss curves.
+- Validation loss curves.
+- Comparison between training and validation errors.
 
-### 5. Classification
+The experiment helps users understand how overfitting occurs when a model performs well on training data but does not generalize as well to unseen data.
 
-This section uses the Wine Dataset to demonstrate a complete classification task.
+### 6. Classification
+
+This section demonstrates a complete classification task using the Wine Dataset.
 
 The application includes:
-- Dataset loading and preprocessing.
-- Training, validation, and testing data.
+- Dataset loading.
+- Data preprocessing and feature scaling.
+- Training, validation, and testing datasets.
 - A neural network with two hidden layers.
-- Model training with early stopping.
+- Model training.
+- Early stopping.
 - Training and validation accuracy.
 - Test accuracy.
 - Confusion matrix.
 - Classification report.
-- Prediction of new input samples.
-
-### 6. Home
-
-The Home page provides an overview of the application and its main features.
+- Prediction of input samples.
 
 ## 🍷 Dataset
 
-The classification section uses the **Wine Dataset** from Scikit-learn.
+The classification section uses the **Wine Dataset** provided by Scikit-learn.
 
-Dataset information:
-- Total samples: 178
-- Features: 13
-- Classes: 3
+### Dataset Information
 
-The dataset is divided into:
-- Training set: 124 samples.
-- Validation set: 27 samples.
-- Testing set: 27 samples.
+| Property | Value |
+|---|---|
+| Total Samples | 178 |
+| Number of Features | 13 |
+| Number of Classes | 3 |
+| Training Samples | 124 |
+| Validation Samples | 27 |
+| Testing Samples | 27 |
+
+The dataset is divided into training, validation, and testing sets.
 
 Feature scaling is performed using StandardScaler.
 
 ## 📊 Model Evaluation
 
-The classification model is evaluated using:
-- Accuracy.
-- Confusion Matrix.
-- Precision.
-- Recall.
-- F1-score.
+The classification model is evaluated using several performance metrics:
 
-The test results depend on the dataset split and training configuration.
+- **Accuracy:** Measures the percentage of correct predictions.
+- **Confusion Matrix:** Shows the relationship between actual and predicted classes.
+- **Precision:** Measures how many positive predictions are correct for each class.
+- **Recall:** Measures how many actual samples are correctly identified.
+- **F1-score:** Combines precision and recall into one metric.
+
+The displayed results depend on the dataset split and training configuration.
 
 ## ⚙️ Installation and Running
+
+Follow these steps to run the application locally.
 
 ### 1. Clone the Repository
 
@@ -198,26 +218,27 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The application will open in your web browser.
+The application will open in your default web browser.
+
+## 🌐 Project Links
+
+- **GitHub Repository:** [Neural Network Project](https://github.com/mahmoud-ragab-dev/Neural-Network-Project)
+- **Live Application:** [Try the Project](https://uhu6k6ngfk9fcqpfvab7jy.streamlit.app/)
 
 ## 👨‍💻 Project Information
 
-**Project Name:** Neural Network Project
-
-**Type:** Educational Interactive Application
-
-**Framework:** Streamlit
-
-**Language:** Python
-
-**GitHub Repository:** [Neural-Network-Project](https://github.com/mahmoud-ragab-dev/Neural-Network-Project)
-
-**Live Application:** [Open Project](https://uhuh6k6ngfk9fcqpfvab7jy.streamlit.app)
-
----
+| Information | Details |
+|---|---|
+| Project Name | Neural Network Project |
+| Project Type | Educational Interactive Application |
+| Programming Language | Python |
+| Framework | Streamlit |
+| Main Dataset | Wine Dataset |
 
 ## 📝 Conclusion
 
-This project provides a practical way to understand the fundamental concepts of Artificial Neural Networks.
+This project provides an interactive way to understand the fundamental concepts of Artificial Neural Networks.
 
-By combining mathematical calculations, interactive experiments, visualizations, and a classification task, the application helps students connect theoretical concepts with practical implementation.
+By combining mathematical calculations, practical experiments, visualizations, and a classification task, the application helps students connect theoretical knowledge with practical implementation.
+
+The project aims to make learning neural networks easier through experimentation and interactive visualization.
