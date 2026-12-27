@@ -21,7 +21,7 @@ biases = [
     np.zeros((1, 2))
 ]
 
-activations, z_values = forward_propagation(
+activations, z_values, dropout_masks = forward_propagation(
     X, weights, biases, activation="relu"
 )
 
